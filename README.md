@@ -1,2 +1,29 @@
-# brand-and-strategy
-A curated guide to GitHub resources for brand builders and strategists, by Rebecca Orlov.
+# 🎯 Brand & Strategy
+
+*Curated by Rebecca Orlov, founder of Epic Playdate.*
+
+A growing collection of GitHub resources for brand builders, creative strategists and curious minds. For creative people, not just coders.
+
+## Marketing & Brand Building
+
+- [Marketing Skills](https://github.com/hyperfx-ai/marketing-skills) — AI-powered marketing, campaigns and competitive research.
+
+## SEO & Discoverability
+
+- [OpenSEO](https://github.com/every-app/open-seo) — AI-powered SEO research and website analysis.
+
+## Audience & Cultural Research
+
+- [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) — Audience insights, social listening and trend discovery.
+
+## Competitive Intelligence
+
+- [Scrapling](https://github.com/D4Vinci/Scrapling) — Web data extraction for research. Advanced setup required.
+
+---
+
+An evolving collection of creative discoveries. All projects are credited to their original creators and have not been independently security-tested.
+
+**Curated by Rebecca Orlov**
+
+[Epic Playdate](https://epicplaydate.co) | [AI as Craft](https://aiascraft.com)
