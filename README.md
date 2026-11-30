@@ -1,3 +1,5 @@
+<img src="./cover.png" alt="Resource Library Cover" width="100%">
+
 # 🎯 Brand & Strategy
 
 *Curated by Rebecca Orlov, founder of Epic Playdate.*
