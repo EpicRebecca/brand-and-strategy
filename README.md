@@ -1,4 +1,4 @@
-<img src="./cover.png" alt="Resource Library Cover" width="100%">
+<img src="./brand.png" alt="Brand & Strategy" width="100%">
 
 # 🎯 Brand & Strategy
 
