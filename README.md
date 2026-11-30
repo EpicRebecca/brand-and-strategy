@@ -1,10 +1,14 @@
 <img src="./brand.png" alt="Brand & Strategy" width="100%">
 
-# 🎯 Brand & Strategy
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  A growing collection of GitHub resources for brand builders, creative strategists and curious minds. For creative people, not just coders.
+</p>
 
-A growing collection of GitHub resources for brand builders, creative strategists and curious minds. For creative people, not just coders.
+
 
 ## Marketing & Brand Building
 
