@@ -13,6 +13,7 @@
 ## Marketing & Brand Building
 
 - [Marketing Skills](https://github.com/hyperfx-ai/marketing-skills) — AI-powered marketing, campaigns and competitive research.
+- [Marketing Skills by Corey Haines](https://github.com/coreyhaines31/marketingskills) — Interconnected AI agent skills for product marketing, positioning, copywriting, SEO, customer research, conversion optimization and growth strategy. Free and MIT-licensed.
 
 ## SEO & Discoverability
 
