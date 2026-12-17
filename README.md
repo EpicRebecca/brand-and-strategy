@@ -26,6 +26,7 @@
 ## Competitive Intelligence
 
 - [Scrapling](https://github.com/D4Vinci/Scrapling) — Web data extraction for research. Advanced setup required.
+- [Firecrawl](https://github.com/firecrawl/firecrawl) — Collect structured information from websites for research and analysis.
 
 ---
 
